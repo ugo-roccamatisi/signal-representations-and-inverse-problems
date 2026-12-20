@@ -2,7 +2,7 @@
 
 Jupyter notebooks covering time-frequency analysis, wavelets, sparse source separation, and gradient-based methods for inverse problems.
 
-This repository contains four practical sessions from the **Signal Representations and Inverse Problems** course at Centrale Lille (groups G1–G2). The notebooks, explanations, figures, and answers are written in English.
+This repository contains four practical sessions of the **Signal Representations and Inverse Problems** course at Centrale Lille, worked through as self-study from the course material. The notebooks, explanations, figures, and answers are written in English.
 
 ![Spectrogram of the bird song recording (Lab 1)](docs/bird-spectrogram.png)
 
@@ -96,12 +96,6 @@ The notebooks were reconstructed from the original lab reports, then rewritten a
 
 Some original course files were unavailable: the two Lab 1 music recordings and `signal_2sinus.mat` are synthetic substitutes, and `module_TDS.py`, `plotwavelet.py` and `nt_toolbox/` are rewritten versions of the course modules. The Boat image comes from the USC-SIPI database.
 
-## Academic use
+## Rights
 
-This repository is intended as a learning and reproducibility resource. Before publicly distributing course material, data, or third-party assets, check the institution's publication rules and the rights associated with each resource.
-
-## License
-
-No license is included by default because the repository contains course resources and data that may be governed by different terms. Add a license only after confirming which materials you are allowed to redistribute.
-
-Part of my [portfolio](https://ugo-roccamatisi.github.io).
+The answers, code and analysis are my own. The lab statements, course modules and third-party assets (such as the Boat image) remain the property of their respective authors and are shared here for learning and review only. No license is granted for them.
