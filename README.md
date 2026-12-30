@@ -2,7 +2,7 @@
 
 Jupyter notebooks covering time-frequency analysis, wavelets, sparse source separation, and gradient-based methods for inverse problems.
 
-This repository contains four practical sessions of the **Signal Representations and Inverse Problems** course at Centrale Lille, worked through as self-study from the course material. The notebooks, explanations, figures, and answers are written in English.
+This repository contains four practical sessions of the **Signal Representations and Inverse Problems** course at Centrale Lille. The notebooks, explanations, figures, and answers are written in English.
 
 **Report (in French, 4 pages): [report/report_signal_and_images.pdf](report/report_signal_and_images.pdf)**
 
