@@ -74,6 +74,7 @@ The parameter searches in Lab 2 and the 5,000 iterations in Lab 4 are the most t
 ├── lab4/                 # Gradient descent, denoising, and inpainting
 │   ├── lab4.ipynb
 │   └── img/
+├── report/               # Report (PDF, in French)
 └── requirements.txt
 ```
 
