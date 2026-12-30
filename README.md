@@ -4,6 +4,8 @@ Jupyter notebooks covering time-frequency analysis, wavelets, sparse source sepa
 
 This repository contains four practical sessions of the **Signal Representations and Inverse Problems** course at Centrale Lille, worked through as self-study from the course material. The notebooks, explanations, figures, and answers are written in English.
 
+**Report (in French, 4 pages): [report/report_signal_and_images.pdf](report/report_signal_and_images.pdf)**
+
 ![Spectrogram of the bird song recording (Lab 1)](docs/bird-spectrogram.png)
 
 ## Contents
